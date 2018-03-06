@@ -10,6 +10,8 @@
 * [Antifragile Systems and Teams](http://techbus.safaribooksonline.com/book/operating-systems-and-server-administration/9781491908587)
 
 ### gRPC
+#### [Repo](https://github.com/lordoflimes/grpc)
+#### Resources
 * [gRPC and the Displacement of REST APIs](https://www.sajari.com/blog/grpc-and-displacement-of-rest-apis)
 * [gRPC exploration in golang](http://husobee.github.io/golang/grpc/2016/03/22/grpc-exploration.html)
 * [REST v. gRPC](https://husobee.github.io/golang/rest/grpc/2016/05/28/golang-rest-v-grpc.html)
