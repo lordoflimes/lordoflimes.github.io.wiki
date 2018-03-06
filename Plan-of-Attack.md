@@ -1,6 +1,10 @@
 # PoA
-## What do I need to work on to get moving:
 
+***
+What do I need to work on to get moving:
+***
+
+## Architecture
 ### Distributed Systems
 * [Designing Distributed Systems](http://techbus.safaribooksonline.com/book/electrical-engineering/computer-engineering/9781491983638)
 * [Building Microservices with Go](http://techbus.safaribooksonline.com/book/programming/go/9781786468666)
@@ -8,6 +12,19 @@
 * [Microservices From Day One: Build robust and scalable software from the start](http://techbus.safaribooksonline.com/book/software-engineering-and-development/9781484219379)
 * [Microservices: Flexible Software Architecture](http://techbus.safaribooksonline.com/book/software-engineering-and-development/9780134650449)
 * [Antifragile Systems and Teams](http://techbus.safaribooksonline.com/book/operating-systems-and-server-administration/9781491908587)
+* [Building Microservices](http://techbus.safaribooksonline.com/book/software-engineering-and-development/9781491950340)
+
+## Web / Frontend
+### HTML 5
+### CSS 
+### JS
+
+## Containers
+### Docker
+
+## Orchestration
+### Kubernetes
+* [Kubernetes Up and Running](http://techbus.safaribooksonline.com/book/networking/9781491935668)
 
 ### gRPC
 #### [Repo](https://github.com/lordoflimes/grpc)
@@ -19,19 +36,23 @@
 ### Protocol Buffers
 * [Proto Deve Guide](http://techbus.safaribooksonline.com/book/operating-systems-and-server-administration/9781491908587)
 
+## Tools
+
 ### Git/Github
 * [Introducing GitHub](http://techbus.safaribooksonline.com/book/software-engineering-and-development/version-control/9781783553716)
 * [GitHub Essentials](http://techbus.safaribooksonline.com/book/software-engineering-and-development/9781491981801)
 * [Git GitHub Masterclass Video](http://techbus.safaribooksonline.com/video/databases/content-management-systems/9781789137293)
+
+## Language
 
 ### Go
 * [Go: Design Patterns for Real-World Projects](http://techbus.safaribooksonline.com/book/programming/go/9781788390552)
 * []()
 * []()
 
+### Kotlin
 
-### Kubernetes
-* [Kubernetes Up and Running](http://techbus.safaribooksonline.com/book/networking/9781491935668)
+## Domain
 
 ### SGP4
 * [Orekit]()
