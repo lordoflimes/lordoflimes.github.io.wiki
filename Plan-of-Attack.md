@@ -14,6 +14,9 @@
 * [gRPC exploration in golang](http://husobee.github.io/golang/grpc/2016/03/22/grpc-exploration.html)
 * [REST v. gRPC](https://husobee.github.io/golang/rest/grpc/2016/05/28/golang-rest-v-grpc.html)
 
+### Protocol Buffers
+* [Proto Deve Guide](http://techbus.safaribooksonline.com/book/operating-systems-and-server-administration/9781491908587)
+
 ### Git/Github
 * [Introducing GitHub](http://techbus.safaribooksonline.com/book/software-engineering-and-development/version-control/9781783553716)
 * [GitHub Essentials](http://techbus.safaribooksonline.com/book/software-engineering-and-development/9781491981801)
@@ -27,3 +30,7 @@
 
 ### Kubernetes
 * [Kubernetes Up and Running](http://techbus.safaribooksonline.com/book/networking/9781491935668)
+
+### SGP4
+* [Orekit]()
+* [C]()
