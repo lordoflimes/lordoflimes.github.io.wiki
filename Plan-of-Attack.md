@@ -20,6 +20,7 @@ See Book Project [Repo](https://github.com/lordoflimes/BNR_FrontEndWebDev)
 ### HTML 5
 ### CSS 
 * [Adobe Color Wheel](https://color.adobe.com/create/color-wheel/)
+* [CSS Knockout Text](https://css-tricks.com/css-techniques-and-effects-for-knockout-text/#more-267485)
 ### JS
 
 ## Containers
