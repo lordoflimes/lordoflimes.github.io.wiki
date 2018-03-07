@@ -46,6 +46,7 @@ See Book Project [Repo](https://github.com/lordoflimes/BNR_FrontEndWebDev)
 * [Introducing GitHub](http://techbus.safaribooksonline.com/book/software-engineering-and-development/version-control/9781783553716)
 * [GitHub Essentials](http://techbus.safaribooksonline.com/book/software-engineering-and-development/9781491981801)
 * [Git GitHub Masterclass Video](http://techbus.safaribooksonline.com/video/databases/content-management-systems/9781789137293)
+* [Git Merging](https://stackoverflow.com/questions/5601931/best-and-safest-way-to-merge-a-git-branch-into-master)
 
 ## Language
 
