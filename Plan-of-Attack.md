@@ -16,7 +16,7 @@ What do I need to work on to get moving:
 
 ## Web / Frontend
 * [Front-End Web Development](http://techbus.safaribooksonline.com/book/web-design-and-development/9780134432595)
-See Book Project [Repo}(https://github.com/lordoflimes/BNR_FrontEndWebDev)
+See Book Project [Repo](https://github.com/lordoflimes/BNR_FrontEndWebDev)
 ### HTML 5
 ### CSS 
 ### JS
